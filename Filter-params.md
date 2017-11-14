@@ -1,8 +1,9 @@
 ```
 {
   //Order By
-  "sort": "id",
-  "order": "asc", //asc|desc
+  "order_by": {
+    field_key: "asc", // asc|desc
+  }
   //Search Query
   "s": {
   	field_key: "field_value",
