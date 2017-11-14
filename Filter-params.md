@@ -1,3 +1,4 @@
+`
 /**
  * @api  {NULL} NULL Filter Document
  * @apiGroup Filter
@@ -26,3 +27,5 @@
  *  "view": "pagination", // pagination | simple_pagination | report (Khi dung voi report thi khuyen khich phai co group by)
  * }
  */
+
+`
