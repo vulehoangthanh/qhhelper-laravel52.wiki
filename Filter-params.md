@@ -1,4 +1,3 @@
-`
 {
   "s": {
   	field_key: "field_value",
@@ -22,4 +21,3 @@
  "having_raw":"total_sales > 2500",
  "view": "pagination", // pagination | simple_pagination | report (Khi dung voi report thi khuyen khich phai co group by)
 }
-`
