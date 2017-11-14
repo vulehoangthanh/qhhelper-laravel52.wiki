@@ -1,10 +1,7 @@
 `
-@api  {NULL} NULL Filter Document
-@apiGroup Filter
-@apiParamExample {json} :
 {
   "s": {
- *	   field_key: "field_value",
+  	field_key: "field_value",
   }
   "with": {
     "relationName_1", "relationName_2"
@@ -25,5 +22,4 @@
  "having_raw":"total_sales > 2500",
  "view": "pagination", // pagination | simple_pagination | report (Khi dung voi report thi khuyen khich phai co group by)
 }
-
 `
