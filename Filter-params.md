@@ -21,6 +21,9 @@
   "where_has": {
    relationName: {field_key: "field_value"}
  },
+ "where_has_in": {
+   relationName: {fieldKey: "field_value"}, // Query Posts Table where_has_in : {tags: {"tags.id": "1,2,3"}}
+ }
  "where_raw": "1 GROUP BY YEAR(start_date), MONTH(start_date)",
  "select_raw": "SUM(price) as total_sales"
  "group_by":""
